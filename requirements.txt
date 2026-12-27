@@ -1,0 +1,32 @@
+# Gradio web application
+gradio==6.33.0
+
+# Deep learning framework
+torch==2.9.1
+torchvision==0.24.1
+
+# Hugging Face models and pipelines
+transformers==5.25.1
+diffusers==0.43.0
+accelerate==1.16.0
+safetensors==0.8.0
+
+# Image processing
+Pillow==11.3.0
+
+# Configuration management
+PyYAML==6.0.2
+
+# Evaluation metrics
+rouge-score==0.1.2
+scikit-learn==1.7.1
+numpy==1.26.4
+
+# Sentiment analysis
+vaderSentiment==3.3.2
+
+# Dataset and result handling
+pandas==2.2.3
+
+# Progress and utilities
+tqdm==4.66.1

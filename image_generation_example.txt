@@ -1,0 +1,19 @@
+TASK: TEXT-TO-IMAGE GENERATION
+
+MODEL: TINY STABLE DIFFUSION
+
+INPUT PROMPT:
+A beautiful sunset over mountains with an orange sky
+and a peaceful natural landscape.
+
+GENERATED OUTPUT:
+See outputs/image_generation/generated_image_1.png
+
+GENERATION SETTINGS:
+Inference Steps: 10
+Image Resolution: 256 x 256
+Guidance Scale: 7.5
+Device: CPU
+
+EVALUATION:
+CLIPScore, Human Rating, and Image Generation Time.

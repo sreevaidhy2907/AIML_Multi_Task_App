@@ -1,0 +1,8 @@
+{
+    "model": "GPT-2",
+    "test_examples": 10,
+    "total_reference_tokens": 110,
+    "average_perplexity": 12.0104,
+    "average_generation_latency_seconds": 0.5895,
+    "seed": 42
+}

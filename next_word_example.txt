@@ -1,0 +1,20 @@
+TASK: TEXT GENERATION / NEXT-WORD PREDICTION
+
+MODEL: GPT-2
+
+INPUT:
+Artificial Intelligence is transforming
+
+GENERATED OUTPUT:
+Artificial Intelligence is transforming the way people
+work, communicate, learn, and solve complex problems.
+
+GENERATION PARAMETERS:
+Temperature: 0.7
+Top-K: 40
+Top-P: 0.90
+Repetition Penalty: 1.2
+Maximum New Tokens: 20
+
+EVALUATION:
+Perplexity, Generation Latency, and Qualitative Output Inspection.

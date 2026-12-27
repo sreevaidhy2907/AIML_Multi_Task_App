@@ -1,0 +1,20 @@
+TASK: TEXT SUMMARIZATION
+
+MODEL: FLAN-T5 BASE
+
+INPUT:
+Artificial Intelligence is transforming several industries,
+including healthcare, education, finance, and transportation.
+Machine learning algorithms can analyze large datasets,
+identify patterns, and support decision-making.
+Deep learning models have further improved the ability
+of computers to understand and generate human language.
+
+EXPECTED OUTPUT:
+Artificial Intelligence is transforming multiple industries
+through machine learning and deep learning technologies,
+enabling data analysis, pattern recognition, and improved
+decision-making.
+
+EVALUATION:
+ROUGE-1, ROUGE-2, ROUGE-L, and inference time.

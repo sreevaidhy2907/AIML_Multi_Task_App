@@ -1,0 +1,20 @@
+TASK: SENTIMENT ANALYSIS
+
+MODEL: DISTILBERT SST-2
+
+INPUT 1:
+I absolutely loved this movie. The acting was excellent
+and the story was engaging.
+
+EXPECTED SENTIMENT:
+POSITIVE
+
+INPUT 2:
+The service was terrible. I had a very disappointing
+experience.
+
+EXPECTED SENTIMENT:
+NEGATIVE
+
+EVALUATION:
+Accuracy, Macro-F1, Confusion Matrix, and Inference Time.
